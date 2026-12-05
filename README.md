@@ -66,4 +66,16 @@ Workers are launched across the selected GPUs. Results are saved under `results/
 
 ## 📚 Citation
 
-The paper link and BibTeX citation will be added here when the public preprint record is available.
+If you find our paper and code helpful, we kindly invite you to give it a star and consider citing our work.
+
+```bibtex
+@misc{lai2026actlikehumansbuilding,
+      title={Act like Humans: Building Proactive Response Ability of Video Multimodal Large Language Models via Training-free Information Estimation}, 
+      author={Bokai Lai and Yuqi Liu and Jiahao Zeng and Qiong Wu and Jun Peng and Chao Chang and Yiyi Zhou},
+      year={2026},
+      eprint={2612.05289},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.05289}, 
+}
+```
